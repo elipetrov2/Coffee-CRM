@@ -1,0 +1,4 @@
+# Coffee CRM uses the Python 3.10+ standard library (sqlite3, csv, pathlib, unittest)
+# with zero mandatory runtime dependencies.
+# Optional developer tools:
+pytest>=8.0.0

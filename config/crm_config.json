@@ -1,0 +1,18 @@
+{
+  "loyalty": {
+    "points_per_shekel": 0.1,
+    "shekel_per_point": 1.0,
+    "completed_statuses": ["Complete"],
+    "sale_transaction_types": ["Sale_Tran"],
+    "redeem_transaction_types": ["Redeem_Tran", "Points_Redeem"]
+  },
+  "sms_targeting": {
+    "min_available_points": 15.0,
+    "min_days_since_last_visit": 7,
+    "vip_points_threshold": 20.0,
+    "winback_days_threshold": 21,
+    "max_targets_per_run": 100,
+    "sms_template_he": "היי {first_name}, יש לך {available_points:.1f} נקודות (שווי ₪{points_value_ils:.1f}) במועדון הלקוחות שלנו! נשמח לראות אותך שוב בסניף {favorite_branch} ולהתפנק בקפה ☕",
+    "sms_template_en": "Hi {first_name}, you have {available_points:.1f} loyalty points (worth {points_value_ils:.1f} ILS) waiting for you! Visit us again at {favorite_branch} for a coffee on your points."
+  }
+}
